@@ -2,64 +2,128 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main
+      style={{
+        minHeight: "100vh",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        padding: "1.5rem",
+        background:
+          "radial-gradient(circle at top, #fff7e6 0, #fdf2ff 40%, #f5f5f5 100%)",
+        fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      }}
+    >
+      <div
+        style={{
+          maxWidth: "480px",
+          width: "100%",
+          background: "white",
+          borderRadius: "1.5rem",
+          padding: "2rem",
+          boxShadow: "0 20px 45px rgba(15, 23, 42, 0.15)",
+          textAlign: "center",
+        }}
+      >
+        <div style={{ fontSize: "0.85rem", letterSpacing: "0.12em", textTransform: "uppercase", color: "#a855f7", marginBottom: "0.75rem" }}>
+          Coming Soon
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
+
+        <h1
+          style={{
+            fontSize: "1.8rem",
+            fontWeight: 700,
+            marginBottom: "0.5rem",
+            color: "#111827",
+          }}
+        >
+          Yugan&apos;s Ear Piercing Ceremony
+        </h1>
+
+        <p style={{ fontSize: "0.95rem", color: "#4b5563", marginBottom: "1.25rem" }}>
+          We&apos;re preparing a special page with all the details, photos, and memories
+          from the function. Please check back closer to the event date.
+        </p>
+
+        <div
+          style={{
+            backgroundColor: "#f9fafb",
+            borderRadius: "1rem",
+            padding: "1rem",
+            marginBottom: "1.25rem",
+            border: "1px solid #e5e7eb",
+          }}
+        >
+          <div style={{ fontSize: "0.8rem", textTransform: "uppercase", color: "#6b7280", marginBottom: "0.4rem", letterSpacing: "0.08em" }}>
+            Event Details
+          </div>
+          <div style={{ fontSize: "0.95rem", color: "#111827", fontWeight: 600 }}>
+            Ear Piercing Function for Yugan
+          </div>
+          <div style={{ fontSize: "0.9rem", color: "#4b5563", marginTop: "0.25rem" }}>
+            Date: <strong>DD MMMM YYYY</strong> <br />
+            Time: <strong>HH:MM AM/PM</strong> <br />
+            Venue: <strong>Your Hall / Temple Name, City</strong>
+          </div>
+        </div>
+
+        <p style={{ fontSize: "0.9rem", color: "#6b7280", marginBottom: "1.25rem" }}>
+          This link is shared on the invitation card. You can revisit this page anytime
+          to see updated details or photos.
+        </p>
+
+        <div style={{ display: "flex", flexDirection: "column", gap: "0.6rem" }}>
+          {/* Replace the href below with your actual Google Maps location when ready */}
           <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#"
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              justifyContent: "center",
+              padding: "0.7rem 1rem",
+              borderRadius: "999px",
+              border: "1px solid #e5e7eb",
+              textDecoration: "none",
+              fontSize: "0.9rem",
+              fontWeight: 500,
+              color: "#111827",
+              backgroundColor: "#f3e8ff",
+            }}
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
+            📍 Venue location (coming soon)
           </a>
+
+          {/* Optional: mailto for RSVP */}
           <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="mailto:youremail@example.com?subject=Regarding Yugan Ear Piercing Function"
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              justifyContent: "center",
+              padding: "0.65rem 1rem",
+              borderRadius: "999px",
+              border: "1px solid #e5e7eb",
+              textDecoration: "none",
+              fontSize: "0.85rem",
+              color: "#4b5563",
+            }}
           >
-            Documentation
+            ✉️ Contact family for more details
           </a>
         </div>
-      </main>
-    </div>
+
+        <div
+          style={{
+            marginTop: "1.5rem",
+            fontSize: "0.75rem",
+            color: "#9ca3af",
+          }}
+        >
+          With love,  
+          <br />
+          <strong>Arun &amp; Family</strong>
+        </div>
+      </div>
+    </main>
   );
 }
